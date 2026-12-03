@@ -1,1 +1,1 @@
-# outletdeposito
+# outletseverance.github.io
