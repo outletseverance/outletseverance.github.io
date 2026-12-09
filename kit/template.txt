@@ -1,29 +1,32 @@
-<title>Outlet de Depósito</title>
+<title>Outlet Severance</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700&family=JetBrains+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800;900&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700&family=JetBrains+Mono:wght@500&display=swap">
 <style>
   /* Layout: a pegboard of hanging price tags — each product is a tag card; the honest defect note is the hero detail. */
   :root {
-    --bg: #FBF7F4; --paper: #FFFFFF; --ink: #3A2A3F; --muted: #7C6C80; --line: #EADFE6;
-    --blush: #F7C6D3; --mint: #BFE8D6; --butter: #FBE6A6; --lilac: #D9CCF5; --sky: #C6DFF6; --peach: #FAD3BE;
-    --accent: #D94F86; --accent-ink: #FFFFFF; --wa: #25A55F; --wa-ink: #FFFFFF; --sale: #2E8B66; --sale-bg: #D6F2E4; --sale-ink: #1E6B4C;
-    --f-display: "Bricolage Grotesque", "Trebuchet MS", system-ui, sans-serif;
+    --bg: #F3F5F4; --paper: #FFFFFF; --ink: #1E2224; --muted: #5E676A; --line: #DCE2E0;
+    --blush: #FDE2E1; --mint: #E3E9E7; --butter: #FFF0EF; --lilac: #F0F3F2; --sky: #E8EDEB; --peach: #FBD3D1;
+    --red: #E3262B; --red-dk: #B51C21; --band-ink: #FFFFFF;
+    --accent: #E3262B; --accent-ink: #FFFFFF; --wa: #1F9D55; --wa-ink: #FFFFFF; --sale: #B51C21; --sale-bg: #FDE2E1; --sale-ink: #A3191E;
+    --f-display: "Archivo", "Arial Black", system-ui, sans-serif;
     --f-body: "Nunito Sans", "Segoe UI", system-ui, sans-serif;
     --f-mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
     --r: 18px;
   }
   @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
-    --bg: #1F1823; --paper: #2A2130; --ink: #F5ECF3; --muted: #BBAABF; --line: #3E3245;
-    --blush: #6B3A4E; --mint: #2F5C4C; --butter: #5E5130; --lilac: #47406A; --sky: #304D66; --peach: #6A4636;
-    --accent: #F28AB3; --accent-ink: #2A1420; --wa: #3DC97A; --wa-ink: #0E2418; --sale: #7FD6AF; --sale-bg: #1F4A39; --sale-ink: #A8EBCB; color-scheme: dark; } }
+    --bg: #131516; --paper: #1D2021; --ink: #F1F3F2; --muted: #A9B2B0; --line: #33393A;
+    --blush: #4A2022; --mint: #2A3032; --butter: #3A2324; --lilac: #262B2C; --sky: #2E3537; --peach: #5A2628;
+    --red: #C8222A; --red-dk: #8F171C; --band-ink: #FFFFFF;
+    --accent: #FF5A5E; --accent-ink: #1A0A0B; --wa: #3DC97A; --wa-ink: #0E2418; --sale: #FF8A8D; --sale-bg: #4A2022; --sale-ink: #FFB3B5; color-scheme: dark; } }
   :root[data-theme="dark"] {
-    --bg: #1F1823; --paper: #2A2130; --ink: #F5ECF3; --muted: #BBAABF; --line: #3E3245;
-    --blush: #6B3A4E; --mint: #2F5C4C; --butter: #5E5130; --lilac: #47406A; --sky: #304D66; --peach: #6A4636;
-    --accent: #F28AB3; --accent-ink: #2A1420; --wa: #3DC97A; --wa-ink: #0E2418; --sale: #7FD6AF; --sale-bg: #1F4A39; --sale-ink: #A8EBCB; color-scheme: dark; }
+    --bg: #131516; --paper: #1D2021; --ink: #F1F3F2; --muted: #A9B2B0; --line: #33393A;
+    --blush: #4A2022; --mint: #2A3032; --butter: #3A2324; --lilac: #262B2C; --sky: #2E3537; --peach: #5A2628;
+    --red: #C8222A; --red-dk: #8F171C; --band-ink: #FFFFFF;
+    --accent: #FF5A5E; --accent-ink: #1A0A0B; --wa: #3DC97A; --wa-ink: #0E2418; --sale: #FF8A8D; --sale-bg: #4A2022; --sale-ink: #FFB3B5; color-scheme: dark; }
 
-  body { background: var(--bg); color: var(--ink); font-family: var(--f-body); font-size: 15px; line-height: 1.5; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--f-body); font-size: 15px; line-height: 1.5; }
   .wrap { max-width: 1180px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
   a { color: inherit; }
   :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 6px; }
@@ -55,7 +58,7 @@
   .ph { aspect-ratio: 4 / 3; max-width: 100%; display: grid; place-items: center; overflow: hidden; background: #FFFFFF; border-bottom: 1px solid var(--line); }
   .ph img { width: 100%; height: 100%; object-fit: contain; }
   .ph img { cursor: zoom-in; }
-  .zoom { position: absolute; right: 10px; bottom: 10px; z-index: 1; display: inline-flex; align-items: center; gap: 6px; font: inherit; font-size: 13px; font-weight: 700; padding: 6px 12px; border-radius: 999px; border: 0; background: rgba(58, 42, 63, .78); color: #fff; cursor: pointer; }
+  .zoom { position: absolute; right: 10px; bottom: 10px; z-index: 1; display: inline-flex; align-items: center; gap: 6px; font: inherit; font-size: 13px; font-weight: 700; padding: 6px 12px; border-radius: 999px; border: 0; background: rgba(30, 34, 36, .78); color: #fff; cursor: pointer; }
   .zoom svg { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 2.2; }
   dialog.lb { width: 100vw; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: rgba(20, 14, 22, .96); color: #fff; }
   dialog.lb::backdrop { background: rgba(20, 14, 22, .96); }
@@ -126,12 +129,30 @@
     .meli, .more { font-size: 15px; } .chip, select.sort { font-size: 15px; } .search { font-size: 16px; }
     .count { font-size: 13px; } footer { font-size: 15px; } .ph.none .msg { font-size: 14px; }
   }
-  @media (prefers-reduced-motion: no-preference) { .tag { transition: transform .2s ease, box-shadow .2s ease; } .tag:hover { transform: translateY(-2px); box-shadow: 0 10px 28px -18px rgba(58, 42, 63, .45); } }
+  @media (prefers-reduced-motion: no-preference) { .tag { transition: transform .2s ease, box-shadow .2s ease; } .tag:hover { transform: translateY(-2px); box-shadow: 0 12px 28px -16px rgba(30, 34, 36, .35); } }
+  /* Marca Severance: rojo, blanco y gris claro, como el logo */
+  .band { background: var(--red); color: var(--band-ink); background-image: radial-gradient(700px 300px at 85% -10%, rgba(255,255,255,.16), transparent 70%), linear-gradient(180deg, var(--red), var(--red-dk)); }
+  .band .kicker { color: rgba(255,255,255,.85); }
+  .band .lede { color: rgba(255,255,255,.92); }
+  .band h1 em { background: #fff; color: var(--red); }
+  .band .how { color: var(--ink); border: 0; box-shadow: 0 18px 40px -20px rgba(0,0,0,.45); }
+  .brand { display: flex; align-items: center; flex-wrap: wrap; gap: 10px 14px; }
+  .logo { display: inline-flex; align-items: center; gap: 8px; font-family: var(--f-display); font-weight: 900; letter-spacing: .14em; font-size: 15px; background: #fff; color: var(--red); padding: 6px 14px; border-radius: 999px; }
+  .logo i { width: 7px; height: 7px; border-radius: 50%; background: var(--red); display: inline-block; }
+  h1 { text-transform: uppercase; letter-spacing: .01em; }
+  .tag { border-top: 4px solid var(--red); box-shadow: 0 1px 2px rgba(0,0,0,.04); }
+  .tag .top::after { border-color: var(--red); }
+  .chip[aria-pressed="true"] { background: var(--red); color: #fff; border-color: var(--red); }
+  .bar { background: var(--paper); }
+  body::before { background: var(--paper); }
+  .badge { box-shadow: 0 8px 20px -8px rgba(227, 38, 43, .7); border: 3px solid #fff; }
+  .price .now { color: var(--ink); }
+  footer { border-top: 4px solid var(--red); }
 </style>
 
-<header class="wrap hero">
+<div class="band"><header class="wrap hero">
   <div>
-    <div class="kicker">Outlet · Stock limitado</div>
+    <div class="brand"><span class="logo" aria-label="Severance"><i></i>SEVERANCE<i></i></span><span class="kicker">Outlet · Stock limitado</span></div>
     <h1>Productos con detalles a <em>precio outlet</em></h1>
     <p class="lede">Devoluciones revisadas: funcionan, pero tienen la caja rota, una marca de uso o les falta algún accesorio. Cada unidad dice exactamente qué tiene. Las que llevan más de 30 días en el Outlet bajan un 10%.</p>
   </div>
@@ -144,7 +165,7 @@
     </ol>
     <div>WhatsApp: <span class="num" id="wa-num">11 3455-0868</span><button class="copy" id="copy-wa" type="button">Copiar</button></div>
   </aside>
-</header>
+</header></div>
 
 <div class="bar">
   <div class="wrap">
